@@ -1,0 +1,8 @@
+nome: "Aliados"
+descricao: "Todo mob que você mata volta como seu aliado: te segue, te protege e te dá presentes quando você clica nele."
+versao: "1.0.1"
+plataforma: "Bedrock"
+min_engine_version: "1.26.0"
+arquivo: "Aliados-Bedrock-1.0.1.mcpack"
+caminho: "aliados/Aliados-Bedrock-1.0.1.mcpack"
+download_url: "https://raw.githubusercontent.com/batatadev-mine/viks-mods/main/aliados/Aliados-Bedrock-1.0.1.mcpack"
