@@ -1,0 +1,8 @@
+nome: "Roleta de Cores"
+descricao: "Uma roleta sorteia uma cor presente na sua área (12 cores + 59 tons). Em 10 segundos, some tudo em volta ate a bedrock, menos os blocos daquela cor!"
+versao: "1.1.2"
+plataforma: "Bedrock"
+min_engine_version: "1.26.0"
+arquivo: "RoletaDeCores-Bedrock-1.1.2.mcpack"
+caminho: "roleta-de-cores/RoletaDeCores-Bedrock-1.1.2.mcpack"
+download_url: "https://raw.githubusercontent.com/batatadev-mine/viks-mods/main/roleta-de-cores/RoletaDeCores-Bedrock-1.1.2.mcpack"
