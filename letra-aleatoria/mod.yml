@@ -1,0 +1,8 @@
+nome: "Letra Aleatória"
+descricao: "A cada rodada sai uma letra e todo bloco que não começa com ela em português desaparece até a bedrock!"
+versao: "1.0.0"
+plataforma: "Bedrock"
+min_engine_version: "1.26.0"
+arquivo: "LetraAleatoria-Bedrock-1.0.0.mcpack"
+caminho: "letra-aleatoria/LetraAleatoria-Bedrock-1.0.0.mcpack"
+download_url: "https://raw.githubusercontent.com/batatadev-mine/viks-mods/main/letra-aleatoria/LetraAleatoria-Bedrock-1.0.0.mcpack"
