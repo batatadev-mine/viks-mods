@@ -1,0 +1,8 @@
+nome: "Se Não For Humano, Feche a Porta"
+descricao: "Minigame de elevador com 60 texturas (30 humanos + 30 anomalias sutis), fases +5/+5, alavancas emperradas e aviso automático."
+versao: "1.2.0"
+plataforma: "Bedrock"
+min_engine_version: "1.26.0"
+arquivo: "NaoEHumano-Bedrock-1.2.0.mcaddon"
+caminho: "nao-e-humano/NaoEHumano-Bedrock-1.2.0.mcaddon"
+download_url: "https://raw.githubusercontent.com/batatadev-mine/viks-mods/main/nao-e-humano/NaoEHumano-Bedrock-1.2.0.mcaddon"
