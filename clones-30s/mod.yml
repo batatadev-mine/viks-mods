@@ -1,0 +1,8 @@
+nome: "Clones 30s"
+descricao: "Grava e reproduz clones em 20 TPS com 16 poses base + 5 camadas combináveis (28 animações Molang), clava/mace, riptide, armaduras, encantamentos e drops preservados."
+versao: "5.0.0"
+plataforma: "Bedrock"
+min_engine_version: "1.26.0"
+arquivo: "Clones30s-Bedrock-5.0.0.mcaddon"
+caminho: "clones-30s/Clones30s-Bedrock-5.0.0.mcaddon"
+download_url: "https://raw.githubusercontent.com/batatadev-mine/viks-mods/main/clones-30s/Clones30s-Bedrock-5.0.0.mcaddon"
